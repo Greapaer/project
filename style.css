@@ -1,0 +1,29 @@
+body{
+    background-color:rgb(31, 30, 30);
+}
+#pusk{
+    font-size: 40px;
+    color: rgb(98, 98, 98);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative; left: 50px;
+}
+#user{
+    font-size: 40px;
+    color: rgb(98, 98, 98);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.children{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    position: relative; left: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+.main{
+    width: 500px;
+    display: flex;
+    
+}
